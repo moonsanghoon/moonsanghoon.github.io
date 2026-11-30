@@ -1,0 +1,12 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.kotlin/
+captures/
+# 서명키와 비밀번호는 절대 저장소에 커밋하지 않는다
+keystore/
+*.jks
+*.keystore
+keystore.properties
