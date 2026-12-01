@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- 별 -->
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M54,28 L60.5,41.5 L75,43.5 L64.5,53.6 L67.1,68 L54,61 L40.9,68 L43.5,53.6 L33,43.5 L47.5,41.5 Z" />
+    <!-- 민트색 레벨업 막대 -->
+    <path android:fillColor="#FF2DD4BF" android:pathData="M38,74 h32 a3,3 0 0 1 3,3 v0 a3,3 0 0 1 -3,3 h-32 a3,3 0 0 1 -3,-3 v0 a3,3 0 0 1 3,-3 z" />
+    <path android:fillColor="#66FFFFFF" android:pathData="M58,74 h12 a3,3 0 0 1 3,3 v0 a3,3 0 0 1 -3,3 h-12 z" />
+</vector>
